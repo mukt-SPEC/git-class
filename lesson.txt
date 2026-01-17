@@ -1,2 +1,2 @@
-Federick learnt how to initialize git in your local repo
-Almansur just asked a question
+Fredrick learnt how to initialize git in your local repo
+Tariq just asked a question
